@@ -1,1 +1,0 @@
-# fitur-operadores-del-mundo
